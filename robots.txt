@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tantancaulking.co.kr/sitemap.xml
